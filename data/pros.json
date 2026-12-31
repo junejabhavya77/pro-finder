@@ -1,0 +1,382 @@
+[
+  {
+    "id": "pro-01",
+    "name": "Aarav Mehta",
+    "city": "Mumbai",
+    "bio": "Candid wedding and editorial photographer specializing in natural-light storytelling and cinematic highlight films.",
+    "services": ["photo", "video"],
+    "hourlyRate": 3500,
+    "rating": 4.9,
+    "reviewCount": 64,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-01/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro01-1/600/400",
+      "https://picsum.photos/seed/pro01-2/600/400",
+      "https://picsum.photos/seed/pro01-3/600/400",
+      "https://picsum.photos/seed/pro01-4/600/400",
+      "https://picsum.photos/seed/pro01-5/600/400",
+      "https://picsum.photos/seed/pro01-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-02",
+    "name": "Diya Kulkarni",
+    "city": "Pune",
+    "bio": "Lifestyle photographer and short-form creator crafting crisp event reels for birthdays, cafes, and boutique launches.",
+    "services": ["photo", "reels"],
+    "hourlyRate": 2200,
+    "rating": 4.7,
+    "reviewCount": 41,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-02/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro02-1/600/400",
+      "https://picsum.photos/seed/pro02-2/600/400",
+      "https://picsum.photos/seed/pro02-3/600/400",
+      "https://picsum.photos/seed/pro02-4/600/400",
+      "https://picsum.photos/seed/pro02-5/600/400",
+      "https://picsum.photos/seed/pro02-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-03",
+    "name": "Rohan Verma",
+    "city": "Delhi",
+    "bio": "DGCA-certified aerial drone pilot and 4K videographer for outdoor weddings, real estate showcases, and concerts.",
+    "services": ["drone", "video"],
+    "hourlyRate": 4800,
+    "rating": 4.8,
+    "reviewCount": 52,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-03/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro03-1/600/400",
+      "https://picsum.photos/seed/pro03-2/600/400",
+      "https://picsum.photos/seed/pro03-3/600/400",
+      "https://picsum.photos/seed/pro03-4/600/400",
+      "https://picsum.photos/seed/pro03-5/600/400",
+      "https://picsum.photos/seed/pro03-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-04",
+    "name": "Sneha Nair",
+    "city": "Bengaluru",
+    "bio": "Full-stack visual storyteller covering startup summits, brand campaigns, and fast-turnaround social reels.",
+    "services": ["photo", "video", "reels"],
+    "hourlyRate": 3800,
+    "rating": 4.9,
+    "reviewCount": 78,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-04/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro04-1/600/400",
+      "https://picsum.photos/seed/pro04-2/600/400",
+      "https://picsum.photos/seed/pro04-3/600/400",
+      "https://picsum.photos/seed/pro04-4/600/400",
+      "https://picsum.photos/seed/pro04-5/600/400",
+      "https://picsum.photos/seed/pro04-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-05",
+    "name": "Kabir Shah",
+    "city": "Surat",
+    "bio": "Event and architectural photographer combining wide aerial drone frames with detailed ground coverage.",
+    "services": ["photo", "drone"],
+    "hourlyRate": 2800,
+    "rating": 4.6,
+    "reviewCount": 33,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-05/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro05-1/600/400",
+      "https://picsum.photos/seed/pro05-2/600/400",
+      "https://picsum.photos/seed/pro05-3/600/400",
+      "https://picsum.photos/seed/pro05-4/600/400",
+      "https://picsum.photos/seed/pro05-5/600/400",
+      "https://picsum.photos/seed/pro05-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-06",
+    "name": "Ananya Joshi",
+    "city": "Ahmedabad",
+    "bio": "Vertical video specialist delivering same-day event reels and behind-the-scenes edits for brands and celebrations.",
+    "services": ["reels", "video"],
+    "hourlyRate": 1900,
+    "rating": 4.5,
+    "reviewCount": 29,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-06/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro06-1/600/400",
+      "https://picsum.photos/seed/pro06-2/600/400",
+      "https://picsum.photos/seed/pro06-3/600/400",
+      "https://picsum.photos/seed/pro06-4/600/400",
+      "https://picsum.photos/seed/pro06-5/600/400",
+      "https://picsum.photos/seed/pro06-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-07",
+    "name": "Vikramaditya Rao",
+    "city": "Bengaluru",
+    "bio": "Commercial cinematographer and FPV drone operator experienced in high-energy music festivals and destination events.",
+    "services": ["drone", "photo", "video"],
+    "hourlyRate": 5500,
+    "rating": 5.0,
+    "reviewCount": 91,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-07/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro07-1/600/400",
+      "https://picsum.photos/seed/pro07-2/600/400",
+      "https://picsum.photos/seed/pro07-3/600/400",
+      "https://picsum.photos/seed/pro07-4/600/400",
+      "https://picsum.photos/seed/pro07-5/600/400",
+      "https://picsum.photos/seed/pro07-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-08",
+    "name": "Meera Deshmukh",
+    "city": "Mumbai",
+    "bio": "Portrait and product photographer focused on clean studio lighting, food styling, and corporate headshots.",
+    "services": ["photo"],
+    "hourlyRate": 2600,
+    "rating": 4.8,
+    "reviewCount": 47,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-08/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro08-1/600/400",
+      "https://picsum.photos/seed/pro08-2/600/400",
+      "https://picsum.photos/seed/pro08-3/600/400",
+      "https://picsum.photos/seed/pro08-4/600/400",
+      "https://picsum.photos/seed/pro08-5/600/400",
+      "https://picsum.photos/seed/pro08-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-09",
+    "name": "Ishaan Malhotra",
+    "city": "Delhi",
+    "bio": "On-site iPhone and gimbal reel creator specializing in rapid-turnaround wedding sangeet and party edits.",
+    "services": ["reels"],
+    "hourlyRate": 1500,
+    "rating": 4.4,
+    "reviewCount": 22,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-09/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro09-1/600/400",
+      "https://picsum.photos/seed/pro09-2/600/400",
+      "https://picsum.photos/seed/pro09-3/600/400",
+      "https://picsum.photos/seed/pro09-4/600/400",
+      "https://picsum.photos/seed/pro09-5/600/400",
+      "https://picsum.photos/seed/pro09-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-10",
+    "name": "Tanvi Patel",
+    "city": "Surat",
+    "bio": "Boutique fashion and family event photographer offering vibrant stills paired with trend-ready Instagram reels.",
+    "services": ["photo", "reels"],
+    "hourlyRate": 2100,
+    "rating": 4.7,
+    "reviewCount": 36,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-10/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro10-1/600/400",
+      "https://picsum.photos/seed/pro10-2/600/400",
+      "https://picsum.photos/seed/pro10-3/600/400",
+      "https://picsum.photos/seed/pro10-4/600/400",
+      "https://picsum.photos/seed/pro10-5/600/400",
+      "https://picsum.photos/seed/pro10-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-11",
+    "name": "Arjun Iyer",
+    "city": "Bengaluru",
+    "bio": "Documentary-style videographer and drone cinematographer for tech conferences, offsites, and outdoor venues.",
+    "services": ["video", "drone"],
+    "hourlyRate": 4500,
+    "rating": 4.8,
+    "reviewCount": 58,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-11/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro11-1/600/400",
+      "https://picsum.photos/seed/pro11-2/600/400",
+      "https://picsum.photos/seed/pro11-3/600/400",
+      "https://picsum.photos/seed/pro11-4/600/400",
+      "https://picsum.photos/seed/pro11-5/600/400",
+      "https://picsum.photos/seed/pro11-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-12",
+    "name": "Riya Chatterjee",
+    "city": "Mumbai",
+    "bio": "Multi-format creative director capturing luxury weddings, art exhibitions, and editorial video campaigns.",
+    "services": ["photo", "video", "reels"],
+    "hourlyRate": 4200,
+    "rating": 4.9,
+    "reviewCount": 69,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-12/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro12-1/600/400",
+      "https://picsum.photos/seed/pro12-2/600/400",
+      "https://picsum.photos/seed/pro12-3/600/400",
+      "https://picsum.photos/seed/pro12-4/600/400",
+      "https://picsum.photos/seed/pro12-5/600/400",
+      "https://picsum.photos/seed/pro12-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-13",
+    "name": "Devansh Gupta",
+    "city": "Delhi",
+    "bio": "Outdoor event and hospitality photographer providing crisp stills and golden-hour drone overviews.",
+    "services": ["photo", "drone"],
+    "hourlyRate": 3200,
+    "rating": 4.5,
+    "reviewCount": 31,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-13/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro13-1/600/400",
+      "https://picsum.photos/seed/pro13-2/600/400",
+      "https://picsum.photos/seed/pro13-3/600/400",
+      "https://picsum.photos/seed/pro13-4/600/400",
+      "https://picsum.photos/seed/pro13-5/600/400",
+      "https://picsum.photos/seed/pro13-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-14",
+    "name": "Pooja Bansal",
+    "city": "Ahmedabad",
+    "bio": "Detail-oriented catalog and e-commerce product photographer with portable strobe setups for on-location shoots.",
+    "services": ["photo"],
+    "hourlyRate": 1800,
+    "rating": 4.3,
+    "reviewCount": 19,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-14/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro14-1/600/400",
+      "https://picsum.photos/seed/pro14-2/600/400",
+      "https://picsum.photos/seed/pro14-3/600/400",
+      "https://picsum.photos/seed/pro14-4/600/400",
+      "https://picsum.photos/seed/pro14-5/600/400",
+      "https://picsum.photos/seed/pro14-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-15",
+    "name": "Siddharth Menon",
+    "city": "Pune",
+    "bio": "Event filmmaker producing color-graded aftermovies and punchy social teasers for college fests and brand activations.",
+    "services": ["video", "reels"],
+    "hourlyRate": 2900,
+    "rating": 4.6,
+    "reviewCount": 44,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-15/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro15-1/600/400",
+      "https://picsum.photos/seed/pro15-2/600/400",
+      "https://picsum.photos/seed/pro15-3/600/400",
+      "https://picsum.photos/seed/pro15-4/600/400",
+      "https://picsum.photos/seed/pro15-5/600/400",
+      "https://picsum.photos/seed/pro15-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-16",
+    "name": "Nisha Kapoor",
+    "city": "Mumbai",
+    "bio": "Dedicated aerial cinematography specialist flying dual-operator cinema drones for coastal weddings and commercials.",
+    "services": ["drone"],
+    "hourlyRate": 5200,
+    "rating": 4.9,
+    "reviewCount": 55,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-16/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro16-1/600/400",
+      "https://picsum.photos/seed/pro16-2/600/400",
+      "https://picsum.photos/seed/pro16-3/600/400",
+      "https://picsum.photos/seed/pro16-4/600/400",
+      "https://picsum.photos/seed/pro16-5/600/400",
+      "https://picsum.photos/seed/pro16-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-17",
+    "name": "Harshvardhan Trivedi",
+    "city": "Surat",
+    "bio": "Versatile wedding and corporate shooter delivering warm documentary photography and crisp multi-cam ceremony videos.",
+    "services": ["photo", "video"],
+    "hourlyRate": 2400,
+    "rating": 4.4,
+    "reviewCount": 27,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-17/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro17-1/600/400",
+      "https://picsum.photos/seed/pro17-2/600/400",
+      "https://picsum.photos/seed/pro17-3/600/400",
+      "https://picsum.photos/seed/pro17-4/600/400",
+      "https://picsum.photos/seed/pro17-5/600/400",
+      "https://picsum.photos/seed/pro17-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-18",
+    "name": "Kavita Shetty",
+    "city": "Bengaluru",
+    "bio": "Food, fitness, and lifestyle content producer creating bright editorial photos and engaging vertical brand reels.",
+    "services": ["reels", "photo"],
+    "hourlyRate": 2700,
+    "rating": 4.7,
+    "reviewCount": 39,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-18/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro18-1/600/400",
+      "https://picsum.photos/seed/pro18-2/600/400",
+      "https://picsum.photos/seed/pro18-3/600/400",
+      "https://picsum.photos/seed/pro18-4/600/400",
+      "https://picsum.photos/seed/pro18-5/600/400",
+      "https://picsum.photos/seed/pro18-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-19",
+    "name": "Pranav Gokhale",
+    "city": "Pune",
+    "bio": "End-to-end production lead offering photography, 4K cinema video, licensed drone sweeps, and live event reels.",
+    "services": ["photo", "video", "drone", "reels"],
+    "hourlyRate": 6200,
+    "rating": 4.9,
+    "reviewCount": 83,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-19/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro19-1/600/400",
+      "https://picsum.photos/seed/pro19-2/600/400",
+      "https://picsum.photos/seed/pro19-3/600/400",
+      "https://picsum.photos/seed/pro19-4/600/400",
+      "https://picsum.photos/seed/pro19-5/600/400",
+      "https://picsum.photos/seed/pro19-6/600/400"
+    ]
+  },
+  {
+    "id": "pro-20",
+    "name": "Aditi Saxena",
+    "city": "Ahmedabad",
+    "bio": "Creative videographer focused on intimate celebrations, artisan product stories, and snappy social cuts.",
+    "services": ["video", "reels"],
+    "hourlyRate": 2000,
+    "rating": 4.6,
+    "reviewCount": 34,
+    "avatarUrl": "https://picsum.photos/seed/pro-avatar-20/200/200",
+    "portfolio": [
+      "https://picsum.photos/seed/pro20-1/600/400",
+      "https://picsum.photos/seed/pro20-2/600/400",
+      "https://picsum.photos/seed/pro20-3/600/400",
+      "https://picsum.photos/seed/pro20-4/600/400",
+      "https://picsum.photos/seed/pro20-5/600/400",
+      "https://picsum.photos/seed/pro20-6/600/400"
+    ]
+  }
+]
