@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Pro Finder",
+    "slug": "pro-finder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "pro-finder",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#2563EB"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": ["expo-router"]
+  }
+}
